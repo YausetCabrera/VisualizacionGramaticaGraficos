@@ -5,7 +5,7 @@ from plotnine import *
 
 @asset
 def islas_raw():
-    df = pd.read_csv("./data/pwbi-1.csv")
+    df = pd.read_csv("pwbi-1.csv")
     return Output(
             value=df,
             metadata={"variables": MetadataValue.json(list(df.columns)), "mensaje": "columnas del dataset"}
